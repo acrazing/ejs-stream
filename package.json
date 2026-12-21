@@ -7,6 +7,7 @@
   "module": "lib/index.mjs",
   "types": "lib/index.d.ts",
   "files": [
+    "LICENSE.ejs",
     "assets/",
     "lib/",
     "src/"
@@ -34,7 +35,7 @@
     "type": "git",
     "url": "git@github.com:acrazing/ejs-stream.git"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@types/jest": "^24.0.18",
     "husky": "^3.0.8",
