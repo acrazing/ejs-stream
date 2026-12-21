@@ -3,7 +3,7 @@
  * @since 2019-10-10 12:45:26
  *
  * most of the code comes from
- * {@link https://github.com/mde/ejs/blob/master/lib/ejs.js}
+ * {@link https://github.com/mde/ejs/blob/v2.7.1/lib/ejs.js}
  */
 
 import { AsyncReadableStream } from './AsyncReadableStream';
